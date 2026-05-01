@@ -13,6 +13,8 @@ all: resume
 resume:
 	$(BUILD_RESUME)
 	$(BUILD_RESUME)
+	mv -v $(RESUME).pdf output/
+	make clean
 
 clean-all:
 	rm -f *.log *.out *.bak *.aux *.toc *.idx *.bbl *.blg *.dvi *.ps *.eps *.pdf
